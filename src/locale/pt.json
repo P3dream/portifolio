@@ -3,8 +3,8 @@
     "header": "Pedro Pizzi",
     "select_language": "Selecione o idioma:",
     "loading_page": "Carregando página",
-    "open_navigation_menu": "Abrir menu de navegacao",
-    "close_navigation_menu": "Fechar menu de navegacao",
+    "open_navigation_menu": "Abrir menu de navegação",
+    "close_navigation_menu": "Fechar menu de navegação",
     "aria_linkedin": "LinkedIn (abre em uma nova aba)",
     "aria_github": "GitHub (abre em uma nova aba)",
     "aria_youtube": "YouTube (abre em uma nova aba)",
@@ -89,9 +89,9 @@
       ]
     },
     "about_title": "Sobre Mim",
-    "about_desc": "Perfil: Engenheiro de Computação, Desenvolvedor Fullstack",
-    "about_desc2": "Sou engenheiro de computação com 5 anos de experiência, sendo 4 trabalhando com desenvolvimento full stack, construindo aplicações escaláveis e de alto desempenho.",
-    "about_desc3": "Tenho experiência no desenvolvimento de soluções de ponta a ponta, com foco em arquitetura de software, segurança e práticas de DevOps. Também trabalhei em projetos de IA, incluindo o fine-tuning de LLMs com QLoRA para classificação de ataques DDoS.",
+    "about_desc": "Engenheiro de Software no BTG Pactual",
+    "about_desc2": "Sou engenheiro de computação e desenvolvedor full stack, com 4 anos de experiência em desenvolvimento de software nos setores aeroespacial e financeiro. No BTG Pactual, desenvolvo sistemas de relatórios financeiros e regulatórios que processam milhões de registros por dia.",
+    "about_desc3": "Antes, na GE Aerospace, liderei a reescrita do backend de um sistema com mais de 130 endpoints e 1.300 usuários, eliminando aproximadamente 800 vulnerabilidades de segurança. Também trabalhei com IA aplicada, fazendo fine-tuning de LLMs com QLoRA para classificar ataques DDoS.",
     "about_desc4": "Falo português, espanhol, inglês e francês e gosto de aprender novas tecnologias e resolver problemas complexos.",
     "about_cta_projects": "Ver projetos",
     "about_cta_resume": "Baixar currículo",
@@ -121,8 +121,8 @@
     "projects": [
       {
         "id": "dos_detection",
-        "title": "Detecção de ataques DoS com LLMs",
-        "description": "Classificação de ataques DoS usando LLMs, com fine-tuning via QLoRA para inferência eficiente e escalável. Projeto de TCC no Cefet/RJ.",
+        "title": "Detecção de ataques DDoS com LLMs",
+        "description": "Classificação de ataques DDoS usando LLMs, com fine-tuning via QLoRA para inferência eficiente e escalável. Projeto de TCC no Cefet/RJ.",
         "image": "/assets/projects/project-dos-image.jpg",
         "path": "https://github.com/P3dream/detect-dos-attacks-with-llama"
       },
@@ -178,7 +178,7 @@
       },
       {
         "title": "Laura Silva de Assis",
-        "description": "Doutora em Engenharia Elétrica e Professor de Engenharia de Computação na Faculdade Estadual de Tecnologia de Rio de Janeiro (CEFET/RJ).",
+        "description": "Doutora em Engenharia Elétrica e Professora de Engenharia de Computação na Faculdade Estadual de Tecnologia de Rio de Janeiro (CEFET/RJ).",
         "image": "assets/recommendation-letters/laura-preview.png",
         "path": "recommendation-letters/recommendation-letter-laura-assis.pdf"
       },
@@ -237,9 +237,11 @@
         "period": "Maio 2026 - Presente",
         "location": "Rio de Janeiro, Brasil",
         "description": [
-          "Desenvolvo e mantenho aplicações full-stack de relatórios financeiros e regulatórios usando React, .NET/C#, SQL e AWS, dando suporte às operações de back-office do BTG Pactual e do Banco PAN.",
-          "Otimizo consultas SQL e workloads no Amazon Athena para processar relatórios financeiros e regulatórios com milhões de registros diários, melhorando performance e eficiência em aplicações de alto volume de dados.",
-          "Desenvolvo workflows de processamento de dados assíncronos e distribuídos usando Windows Services, Amazon SQS e Amazon S3, para ingestão e transformação de dados financeiros críticos para o negócio."
+          "Desenvolvo e mantenho aplicações de relatórios financeiros e regulatórios para o time de Finance do BTG Pactual, dando suporte a operações críticas do negócio.",
+          "Projeto e implemento pipelines de integração e processamento de dados na AWS (Lambda, S3, Amazon Data Firehose, Glue e Athena), com milhões de registros por dia.",
+          "Desenvolvo workflows assíncronos e distribuídos com Amazon SQS, Windows Services e componentes serverless da AWS para ingestão, transformação e processamento de dados.",
+          "Conteinerizo workloads com Docker e os executo como batch jobs no AWS Batch para processamento de dados em larga escala.",
+          "Trabalho com bancos relacionais e NoSQL, incluindo Amazon Aurora, PostgreSQL e DynamoDB, criando soluções de acesso a dados e otimizando consultas."
         ],  
         "stack": [
           "React",
@@ -249,7 +251,15 @@
           "AWS",
           "Amazon Athena",
           "Amazon SQS",
-          "Amazon S3"
+          "Amazon S3",
+          "AWS Lambda",
+          "AWS Glue",
+          "Amazon Data Firehose",
+          "AWS Batch",
+          "Docker",
+          "Amazon Aurora",
+          "PostgreSQL",
+          "DynamoDB"
         ]
       },
       {
@@ -259,9 +269,9 @@
         "location": "Valladolid, Castilla y León, Espanha",
         "description": [
           "Desenvolvi novas funcionalidades como Full Stack Developer usando AdonisJS e Angular.",
-          "Desenvolvimento de backend seguindo princípios de separação de responsabilidades para código mais manutenível.",
+          "Desenvolvimento de backend com Node.js e TypeScript, aplicando princípios de Clean Architecture e Domain-Driven Design (DDD).",
           "Desenvolvimento de frontend com Angular, RxJS, pipes e formulários dinâmicos para criar UIs responsivas.",
-          "Colaborei com a equipe para entregar funcionalidades de forma eficiente mantendo estrutura e clareza do código."
+          "Colaborei com uma equipe inteiramente espanhola para entregar funcionalidades com eficiência, mantendo a estrutura e a clareza do código."
         ],
         "stack": ["AdonisJS", "Angular", "RxJS"]
       },
@@ -272,8 +282,8 @@
         "location": "Rio de Janeiro, Brasil",
         "description": [
           "Implementei funcionalidades em múltiplas aplicações, garantindo desempenho, escalabilidade e segurança.",
-          "Reescrevi o backend de um sistema com mais de 1.000 usuários, reduzindo vulnerabilidades de 800 para 0 e transformando-o em uma ferramenta global.",
-          "Implementei autenticação segura usando OAuth 2.0 e otimizei consultas SAP HANA para melhorar performance.",
+          "Liderei a reescrita completa do backend (130+ endpoints), migrando de Node.js para NestJS, em um sistema com mais de 1.300 usuários consolidado para uso global, eliminando aproximadamente 800 vulnerabilidades de segurança.",
+          "Implementei autenticação OAuth 2.0, testes automatizados e documentação de APIs com Swagger, além de otimizar consultas SAP HANA.",
           "Configurei monitoramento do sistema com Grafana e Prometheus para métricas em tempo real e logging."
         ],
         "stack": ["Vue.js", "Nest.js", "React.js", "Python", "Flask", "Postgres", "SAP HANA", "SQLite"]
@@ -304,7 +314,7 @@
     {
       "role": "Graduação em Engenharia de Computação",
       "company": "Cefet/RJ - Centro Federal de Educação Tecnológica Celso Suckow da Fonseca",
-      "period": "Fevereiro 2020 - Dezembro 2026",
+      "period": "Fevereiro 2020 - Março 2026",
       "location": "Rio de Janeiro, Brasil",
       "description": [
         "Graduação em Engenharia de Computação com foco em desenvolvimento de software, sistemas embarcados e inteligência artificial."
@@ -314,7 +324,7 @@
     {
       "role": "Intercâmbio Acadêmico Internacional – Engenharia de Computação",
       "company": "Universidad de Valladolid",
-      "period": "Agosto 2025 - Fevereiro 2026",
+      "period": "Setembro 2025 - Fevereiro 2026",
       "location": "Valladolid, Espanha",
       "description": [
         "Programa de intercâmbio acadêmico com foco em desenvolvimento de projetos em engenharia de software e cibersegurança.",
@@ -334,6 +344,8 @@
       "stack": ["Python", "Modelos LLaMA", "Quantização", "Fine-tuning", "IA Generativa", "LLMs"]
     }
     ],
+    "tech_stack_title": "Tecnologias",
+    "tech_stack_databases": "Bancos de Dados",
     "academic_experience_title": "Pesquisa e Formação Acadêmica",
     "academic_experience_desc": "Principais pesquisas, projetos e experiências acadêmicas durante minha graduação.",
     "research_cta_title": "Projeto de pesquisa GenGuardian",

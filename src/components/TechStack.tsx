@@ -1,4 +1,5 @@
 import { Code2, Database, Layers3, ServerCog } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 const techSections = {
     Backend: ["Nest.js", "Node.js", ".NET", "RESTful APIs", "Python"],
@@ -15,11 +16,13 @@ const sectionIcons = {
 };
 
 const TechStack = () => {
+    const { t } = useTranslation();
+
     return (
         <section className="mx-auto max-w-screen-2xl overflow-hidden rounded-xl border border-slate-600/80 bg-slate-900/75 px-4 py-5 text-gray-100 shadow-lg backdrop-blur sm:px-6 sm:py-6">
             <div className="mb-5">
                 <h2 className="text-2xl font-bold leading-tight sm:text-3xl">
-                    Tech Stack
+                    {t("tech_stack_title")}
                 </h2>
             </div>
 
@@ -36,7 +39,7 @@ const TechStack = () => {
                                     return <Icon className="h-5 w-5" aria-hidden="true" />;
                                 })()}
                             </span>
-                            <h3 className="text-lg font-semibold text-gray-50">{section}</h3>
+                            <h3 className="text-lg font-semibold text-gray-50">{section === "Databases" ? t("tech_stack_databases") : section}</h3>
                         </div>
                         <div className="flex flex-wrap gap-2">
                             {techs.map((tech, index) => (

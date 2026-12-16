@@ -3,8 +3,8 @@
     "header": "Pedro Pizzi",
     "select_language": "Selecciona el idioma:",
     "loading_page": "Cargando página",
-    "open_navigation_menu": "Abrir menu de navegacion",
-    "close_navigation_menu": "Cerrar menu de navegacion",
+    "open_navigation_menu": "Abrir menú de navegación",
+    "close_navigation_menu": "Cerrar menú de navegación",
     "aria_linkedin": "LinkedIn (se abre en una nueva pestaña)",
     "aria_github": "GitHub (se abre en una nueva pestaña)",
     "aria_youtube": "YouTube (se abre en una nueva pestaña)",
@@ -35,36 +35,36 @@
       }
     },
     "research": {
-      "eyebrow": "IA aplicada, ciberseguridad e ingenieria de sistemas",
+      "eyebrow": "IA aplicada, ciberseguridad e ingeniería de sistemas",
       "title": "Research & Engineering",
-      "description": "Trabajos de investigacion donde conecto investigacion academica con software funcional. El proyecto principal es GenGuardian, mi trabajo final sobre deteccion y mitigacion de ataques DDoS usando modelos LLaMA compactos ajustados con QLoRA.",
+      "description": "Trabajos de investigación donde conecto investigación académica con software funcional. El proyecto principal es GenGuardian, mi trabajo final sobre detección y mitigación de ataques DDoS usando modelos LLaMA compactos ajustados con QLoRA.",
       "full_paper_button": "Leer tesis completa",
-      "repository_button": "Ver codigo fuente",
-      "thesis_title": "GenGuardian: deteccion de DDoS con modelos LLaMA optimizados",
-      "thesis_summary": "La tesis evalua Llama 3.2-1B como clasificador local de trafico de red. Compara zero-shot, prompt engineering y fine-tuning supervisado, y luego integra el modelo ajustado en un pipeline modular de estilo IPS con captura de trafico, FastAPI, Ollama y bloqueo automatico mediante iptables.",
-      "highlights_title": "Que demuestra el trabajo",
+      "repository_button": "Ver código fuente",
+      "thesis_title": "GenGuardian: detección de DDoS con modelos LLaMA optimizados",
+      "thesis_summary": "La tesis evalúa Llama 3.2-1B como clasificador local de tráfico de red. Compara zero-shot, prompt engineering y fine-tuning supervisado, y luego integra el modelo ajustado en un pipeline modular de estilo IPS con captura de tráfico, FastAPI, Ollama y bloqueo automático mediante iptables.",
+      "highlights_title": "Qué demuestra el trabajo",
       "highlights": [
-        "Un modelo LLaMA compacto de 1 billon de parametros puede adaptarse a datos estructurados de ciberseguridad cuando se ajusta con metodos eficientes en parametros.",
-        "QLoRA y la cuantizacion de 4 bits hicieron que el modelo fuera practico para ejecucion local, con un modelo GGUF exportado de alrededor de 807 MB.",
-        "El diseno del sistema va mas alla de un notebook: los flujos de red se extraen con CICFlowMeter, se procesan con una API, se clasifican localmente mediante Ollama y se conectan a logica de mitigacion.",
-        "La investigacion compara el enfoque basado en LLM con resultados de machine learning clasico, posicionando GenGuardian como una alternativa reproducible y controlada localmente."
+        "Un modelo LLaMA compacto de mil millones de parámetros puede adaptarse a datos estructurados de ciberseguridad cuando se ajusta con métodos eficientes en parámetros.",
+        "QLoRA y la cuantización de 4 bits hicieron que el modelo fuera práctico para ejecución local, con un modelo GGUF exportado de alrededor de 807 MB.",
+        "El diseño del sistema va más allá de un notebook: los flujos de red se extraen con CICFlowMeter, se procesan con una API, se clasifican localmente mediante Ollama y se conectan a lógica de mitigación.",
+        "La investigación compara el enfoque basado en LLM con resultados de machine learning clásico, posicionando GenGuardian como una alternativa reproducible y controlada localmente."
       ],
       "metrics_title": "Resultados experimentales",
       "metrics": [
         {
           "label": "SYN Flood",
           "value": "99,90%",
-          "detail": "Exactitud despues del fine-tuning supervisado en CICDDoS2019."
+          "detail": "Exactitud después del fine-tuning supervisado en CICDDoS2019."
         },
         {
           "label": "UDPLag",
           "value": "98,53%",
-          "detail": "Exactitud en un segundo escenario de ataque con un dataset balanceado mas pequeno."
+          "detail": "Exactitud en un segundo escenario de ataque con un dataset balanceado más pequeño."
         },
         {
           "label": "Multiclase",
           "value": "98%",
-          "detail": "Exactitud entre las clases de trafico BENIGN, UDP, UDPLag y SYN."
+          "detail": "Exactitud entre las clases de tráfico BENIGN, UDP, UDPLag y SYN."
         },
         {
           "label": "Inferencia",
@@ -76,22 +76,22 @@
       "artifacts": [
         {
           "title": "Tesis completa",
-          "description": "Version completa en PDF de la tesis de GenGuardian, con fundamentos, metodologia, entorno experimental, resultados y trabajo futuro.",
+          "description": "Versión completa en PDF de la tesis de GenGuardian, con fundamentos, metodología, entorno experimental, resultados y trabajo futuro.",
           "href": "/TCC_Pedro_Pizzi_final.pdf",
           "kind": "paper"
         },
         {
           "title": "Repositorio GenGuardian",
-          "description": "Repositorio del proyecto con preparacion de datos, notebooks de fine-tuning y recursos de implementacion para deteccion de DDoS con LLaMA.",
+          "description": "Repositorio del proyecto con preparación de datos, notebooks de fine-tuning y recursos de implementación para detección de DDoS con LLaMA.",
           "href": "https://github.com/P3dream/detect-dos-attacks-with-llama",
           "kind": "code"
         }
       ]
     },
     "about_title": "Sobre Mí",
-    "about_desc": "Perfil: Ingeniero en Computación, Desarrollador Fullstack",
-    "about_desc2": "Soy ingeniero en computación con 5 años de experiencia, incluidos 4 años trabajando con desarrollo full stack, construyendo aplicaciones escalables y de alto rendimiento.",
-    "about_desc3": "Tengo experiencia diseñando y desarrollando soluciones end-to-end, con enfoque en arquitectura de software, seguridad y prácticas DevOps. También he trabajado en proyectos de IA, incluyendo el fine-tuning de LLMs usando QLoRA para la clasificación de ataques DDoS.",
+    "about_desc": "Ingeniero de Software en BTG Pactual",
+    "about_desc2": "Soy ingeniero en computación y desarrollador full stack, con 4 años de experiencia en desarrollo de software en los sectores aeroespacial y financiero. En BTG Pactual desarrollo sistemas de reportes financieros y regulatorios que procesan millones de registros al día.",
+    "about_desc3": "Antes, en GE Aerospace, lideré la reescritura del backend de un sistema con más de 130 endpoints y 1.300 usuarios, eliminando aproximadamente 800 vulnerabilidades de seguridad. También he trabajado en IA aplicada, con fine-tuning de LLMs mediante QLoRA para clasificar ataques DDoS.",
     "about_desc4": "Hablo portugués, español, inglés y francés, y disfruto aprender nuevas tecnologías y resolver problemas complejos.",
     "about_cta_projects": "Ver proyectos",
     "about_cta_resume": "Descargar currículum",
@@ -109,8 +109,8 @@
     "projects": [
       {
         "id": "dos_detection",
-        "title": "Detección de ataques DoS con LLMs",
-        "description": "Clasificación de ataques DoS utilizando LLMs, con fine-tuning mediante QLoRA para una inferencia eficiente y escalable. Proyecto final en Cefet/RJ.",
+        "title": "Detección de ataques DDoS con LLMs",
+        "description": "Clasificación de ataques DDoS utilizando LLMs, con fine-tuning mediante QLoRA para una inferencia eficiente y escalable. Proyecto final en Cefet/RJ.",
         "image": "/assets/projects/project-dos-image.jpg",
         "path": "https://github.com/P3dream/detect-dos-attacks-with-llama"
       },
@@ -235,9 +235,11 @@
         "period": "Mayo 2026 - Actualidad",
         "location": "Río de Janeiro, Brasil",
         "description": [
-          "Desarrollo y mantenimiento de aplicaciones full stack para informes financieros y regulatorios utilizando React, .NET/C#, SQL y AWS, dando soporte a las operaciones de back office de BTG Pactual y Banco PAN.",
-          "Optimización de consultas SQL y cargas de trabajo en Amazon Athena para procesar informes financieros y regulatorios con millones de registros diarios, mejorando el rendimiento y la eficiencia de las aplicaciones.",
-          "Desarrollo de flujos de procesamiento de datos asíncronos y distribuidos utilizando Windows Services, Amazon SQS y Amazon S3 para la ingesta y transformación de datos financieros."
+          "Desarrollo y mantenimiento de aplicaciones de reportes financieros y regulatorios para el equipo de Finanzas de BTG Pactual, dando soporte a operaciones críticas del negocio.",
+          "Diseño e implementación de pipelines de integración y procesamiento de datos en AWS (Lambda, S3, Amazon Data Firehose, Glue y Athena), con millones de registros diarios.",
+          "Desarrollo de flujos asíncronos y distribuidos con Amazon SQS, Windows Services y componentes serverless de AWS para la ingesta, transformación y procesamiento de datos.",
+          "Contenerización de cargas de trabajo con Docker y ejecución como batch jobs en AWS Batch para el procesamiento de datos a gran escala.",
+          "Trabajo con bases de datos relacionales y NoSQL, incluidas Amazon Aurora, PostgreSQL y DynamoDB, con soluciones de acceso a datos y optimización de consultas."
         ],
         "stack": [
           "React",
@@ -247,7 +249,15 @@
           "AWS",
           "Amazon Athena",
           "Amazon SQS",
-          "Amazon S3"
+          "Amazon S3",
+          "AWS Lambda",
+          "AWS Glue",
+          "Amazon Data Firehose",
+          "AWS Batch",
+          "Docker",
+          "Amazon Aurora",
+          "PostgreSQL",
+          "DynamoDB"
         ]
       },
       {
@@ -257,9 +267,9 @@
         "location": "Valladolid, Castilla y León, España",
         "description": [
           "Desarrollé nuevas funcionalidades como Full Stack Developer usando AdonisJS y Angular.",
-          "Desarrollo de backend siguiendo principios de separación de responsabilidades para un código más mantenible.",
+          "Desarrollo de backend con Node.js y TypeScript, aplicando principios de Clean Architecture y Domain-Driven Design (DDD).",
           "Desarrollo de frontend con Angular, RxJS, pipes y formularios dinámicos para crear interfaces responsivas.",
-          "Colaboré con el equipo para entregar funcionalidades de manera eficiente manteniendo estructura y claridad del código."
+          "Colaboré con un equipo íntegramente español para entregar funcionalidades de forma eficiente, manteniendo la estructura y claridad del código."
         ],
         "stack": ["AdonisJS", "Angular", "RxJS"]
       },
@@ -270,8 +280,8 @@
         "location": "Río de Janeiro, Brasil",
         "description": [
           "Implementé funcionalidades en múltiples aplicaciones, asegurando rendimiento, escalabilidad y seguridad.",
-          "Reescribí el backend de un sistema con más de 1.000 usuarios, reduciendo vulnerabilidades de 800 a 0 y transformándolo en una herramienta global.",
-          "Implementé autenticación segura usando OAuth 2.0 y optimicé consultas SAP HANA para mejorar el rendimiento.",
+          "Lideré la reescritura completa del backend (130+ endpoints), migrando de Node.js a NestJS, en un sistema con más de 1.300 usuarios consolidado para uso global, eliminando aproximadamente 800 vulnerabilidades de seguridad.",
+          "Implementé autenticación OAuth 2.0, pruebas automatizadas y documentación de APIs con Swagger, además de optimizar consultas SAP HANA.",
           "Configuré monitoreo del sistema con Grafana y Prometheus para métricas en tiempo real y logging."
         ],
         "stack": ["Vue.js", "Nest.js", "React.js", "Python", "Flask", "Postgres", "SAP HANA", "SQLite"]
@@ -302,7 +312,7 @@
       {
         "role": "Grado en Ingeniería Informática",
         "company": "Cefet/RJ - Centro Federal de Educación Tecnológica Celso Suckow da Fonseca",
-        "period": "Febrero 2020 - Diciembre 2026",
+        "period": "Febrero 2020 - Marzo 2026",
         "location": "Río de Janeiro, Brasil",
         "description": [
           "Grado en Ingeniería Informática con enfoque en desarrollo de software, sistemas embebidos e inteligencia artificial."
@@ -312,7 +322,7 @@
       {
         "role": "Intercambio Académico Internacional – Ingeniería Informática",
         "company": "Universidad de Valladolid",
-        "period": "Agosto 2025 - Febrero 2026",
+        "period": "Septiembre 2025 - Febrero 2026",
         "location": "Valladolid, España",
         "description": [
           "Participé en un programa de intercambio académico enfocado en proyectos de ingeniería de software y ciberseguridad.",
@@ -332,6 +342,10 @@
         "stack": ["Python", "Modelos LLaMA", "Cuantización", "Fine-tuning", "IA Generativa", "LLMs"]
       }
     ],
+    "tech_stack_title": "Tecnologías",
+    "tech_stack_databases": "Bases de datos",
+    "work_experience_title": "Experiencia Profesional",
+    "work_experience_desc": "Haz clic para expandir y ver más sobre mis experiencias profesionales.",
     "academic_experience_title": "Investigación y Experiencia Académica",
     "academic_experience_desc": "Experiencias académicas, proyectos e investigaciones destacadas durante mi carrera.",
     "research_cta_title": "Proyecto de investigación GenGuardian",

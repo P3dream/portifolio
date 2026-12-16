@@ -9,7 +9,7 @@ const Interchange = () => {
       {/* Foto de fundo */}
       <img
         src={interchangePhoto}
-        alt="Intercâmbio"
+        alt={t("interchange.title")}
         loading="lazy"
         decoding="async"
         className="absolute inset-0 w-full h-full object-cover"

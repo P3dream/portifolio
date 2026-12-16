@@ -89,9 +89,9 @@
       ]
     },
     "about_title": "About Me",
-    "about_desc": "Profile: Software Engineer",
-    "about_desc2": "I'm a Computer Engineer with experience in full stack development, building scalable and high performance applications.",
-    "about_desc3": "I have experience designing and developing complete solutions, with a focus on software architecture, security, and DevOps practices. I've also worked on AI projects, including LLM fine tuning with QLoRA for DDoS attack classification.",
+    "about_desc": "Software Engineer at BTG Pactual",
+    "about_desc2": "I'm a Computer Engineer and full stack developer with 4 years of software development experience across aerospace and financial services. At BTG Pactual, I build financial and regulatory reporting systems that process millions of records daily.",
+    "about_desc3": "Previously, at GE Aerospace, I led the backend rewrite of a system with 130+ endpoints and 1,300+ users, eliminating approximately 800 security vulnerabilities. I have also worked on applied AI, fine-tuning LLMs with QLoRA to classify DDoS attacks.",
     "about_desc4": "I speak Portuguese, Spanish, English, and French, and I enjoy learning new technologies and solving complex problems.",
     "about_cta_projects": "View projects",
     "about_cta_resume": "Download resume",
@@ -104,8 +104,8 @@
     "projects": [
       {
         "id": "dos_detection",
-        "title": "DoS Attack Detection with Generative AI",
-        "description": "DoS attack classification using LLMs, fine-tuned with QLoRA for efficient and scalable inference. Final project at Cefet/RJ.",
+        "title": "DDoS Attack Detection with Generative AI",
+        "description": "DDoS attack classification using LLMs, fine-tuned with QLoRA for efficient and scalable inference. Final project at Cefet/RJ.",
         "image": "/assets/projects/project-dos-image.jpg",
         "path": "https://github.com/P3dream/detect-dos-attacks-with-llama"
       },
@@ -235,9 +235,11 @@
         "period": "May 2026 - Present",
         "location": "Rio de Janeiro, Brazil",
         "description": [
-          "Develop and maintain full stack applications for financial and regulatory reporting using React, .NET/C#, SQL, and AWS, supporting back office operations for BTG Pactual and Banco PAN.",
-          "Optimize SQL queries and Amazon Athena workloads to process financial and regulatory reports containing millions of records daily, improving performance and efficiency across data intensive applications.",
-          "Develop asynchronous and distributed data processing workflows using Windows Services, Amazon SQS, and Amazon S3 for the ingestion and transformation of financial data."
+          "Develop and maintain financial and regulatory reporting applications for BTG Pactual's Finance team, supporting critical business operations.",
+          "Design and implement data integration and processing pipelines on AWS (Lambda, S3, Amazon Data Firehose, Glue and Athena), handling millions of records daily.",
+          "Develop asynchronous and distributed workflows using Amazon SQS, Windows Services and AWS serverless components for data ingestion, transformation and processing.",
+          "Containerize workloads with Docker and run them as batch jobs on AWS Batch for large-scale data processing.",
+          "Work with relational and NoSQL databases, including Amazon Aurora, PostgreSQL and DynamoDB, building data access solutions and optimizing query performance."
         ],
         "stack": [
           "React",
@@ -247,19 +249,27 @@
           "AWS",
           "Amazon Athena",
           "Amazon SQS",
-          "Amazon S3"
+          "Amazon S3",
+          "AWS Lambda",
+          "AWS Glue",
+          "Amazon Data Firehose",
+          "AWS Batch",
+          "Docker",
+          "Amazon Aurora",
+          "PostgreSQL",
+          "DynamoDB"
         ]
       },
       {
         "role": "Software Engineer",
         "company": "DUONEX",
         "period": "December 2025 - January 2026",
-        "location": "Valladolid, Castilla and Leon, Spain",
+        "location": "Valladolid, Castile and León, Spain",
         "description": [
           "Developed new features as a Full Stack Developer using AdonisJS and Angular.",
-          "Backend development following separation of concerns for maintainable code.",
+          "Backend development with Node.js and TypeScript, applying Clean Architecture and Domain-Driven Design (DDD) principles.",
           "Frontend development with Angular, RxJS, pipes, and dynamic forms to create responsive UIs.",
-          "Collaborated with the team to deliver features efficiently while maintaining code structure and clarity."
+          "Collaborated with a fully Spanish team to deliver features efficiently while keeping the code structured and clear."
         ],
         "stack": ["AdonisJS", "Angular", "RxJS"]
       },
@@ -270,8 +280,8 @@
         "location": "Rio de Janeiro, Brazil",
         "description": [
           "Implemented features across multiple applications, ensuring performance, scalability, and security.",
-          "Rewrote backend of a system with over 1,000 users, reducing vulnerabilities from 800 to 0 and transforming it into a global tool.",
-          "Implemented secure authentication using OAuth 2.0 and optimized SAP HANA queries for better performance.",
+          "Led the complete backend rewrite (130+ endpoints), migrating from Node.js to NestJS, for a system with 1,300+ users consolidated for global use, eliminating approximately 800 security vulnerabilities.",
+          "Implemented OAuth 2.0 authentication, automated testing and Swagger API documentation, and optimized SAP HANA queries.",
           "Configured system monitoring with Grafana and Prometheus for real-time metrics and logging."
         ],
         "stack": ["Vue.js", "Nest.js", "React.js", "Python", "Flask", "Postgres", "SAP HANA", "SQLite"]
@@ -293,7 +303,7 @@
         "period": "November 2020 - November 2021",
         "location": "Remote",
         "description": [
-          "I was a intern in the Local Delivery Manager team at Orange Business Services, where my scope of work was circuit ordering, facility scheduling, ordering circuit parts and management of orders for the North American region."
+          "I was an intern in the Local Delivery Manager team at Orange Business Services, where my scope of work was circuit ordering, facility scheduling, ordering circuit parts and management of orders for the North American region."
         ],
         "stack": ["Operations", "Order Management"]
       }
@@ -302,7 +312,7 @@
       {
         "role": "Bachelor's Degree in Computer Engineering",
         "company": "Cefet/RJ - Federal Center for Technological Education Celso Suckow da Fonseca",
-        "period": "February 2020 - December 2026",
+        "period": "February 2020 - March 2026",
         "location": "Rio de Janeiro, Brazil",
         "description": [
           "Bachelor's in Computer Engineering with a focus on software development, embedded systems, and artificial intelligence."
@@ -312,7 +322,7 @@
       {
         "role": "International Academic Exchange – Computer Engineering",
         "company": "Universidad de Valladolid",
-        "period": "August 2025 - February 2026",
+        "period": "September 2025 - February 2026",
         "location": "Valladolid, Spain",
         "description": [
           "Participated in an academic exchange program focused on software engineering and cybersecurity projects.",
@@ -334,6 +344,8 @@
     ],
     "work_experience_title": "Professional Experience",
     "work_experience_desc": "Click to expand and see more about my professional experiences.",
+    "tech_stack_title": "Tech Stack",
+    "tech_stack_databases": "Databases",
     "academic_experience_title": "Research and Academic Experience",
     "academic_experience_desc": "Highlighted research, projects, and academic experiences during my undergraduate studies.",
     "research_cta_title": "GenGuardian research project",
