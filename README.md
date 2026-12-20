@@ -1,54 +1,49 @@
-# React + TypeScript + Vite
+# Pedro Pizzi - Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio of Pedro Pizzi, a full-stack software engineer working with financial systems, distributed back ends and applied AI.
 
-Currently, two official plugins are available:
+Live site: https://www.pedropizzi.com
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## What is in it
 
-## Expanding the ESLint configuration
+- About me, work experience and tech stack
+- Projects, including GenGuardian (LLM-based DDoS detection, my bachelor's thesis)
+- Research and engineering write-ups
+- Certificates
+- Resume page
+- Available in English, Portuguese, Spanish and French
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Tech stack
 
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+- React 19 and TypeScript, built with Vite
+- Tailwind CSS v4 for styling
+- React Router v7 for client-side routing
+- Framer Motion for animations
+- i18next with browser language detection (en, pt, es, fr)
+- Deployed on Vercel, with Vercel Analytics for page views
+
+## How it works
+
+- Content lives in the locale JSON files (src/locale), not in the components, so every language shares the same pages.
+- The build runs a prerender step after the Vite build, so pages ship as static HTML.
+- vercel.json rewrites non-asset paths to index.html so routes keep working on refresh.
+
+## Running locally
+
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Other scripts:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- `npm run build`: type-check, production build and prerender
+- `npm run lint`: ESLint
+- `npm run preview`: serve the production build locally
 
-export default tseslint.config({
-  plugins: {
-    // Add the react-x and react-dom plugins
-    'react-x': reactX,
-    'react-dom': reactDom,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended typescript rules
-    ...reactX.configs['recommended-typescript'].rules,
-    ...reactDom.configs.recommended.rules,
-  },
-})
-```
+There is no test runner configured yet.
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/pedrocarneiropizzi/
+- GitHub: https://github.com/P3dream
